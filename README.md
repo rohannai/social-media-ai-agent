@@ -43,7 +43,7 @@ Invoke-RestMethod -Method Post -Uri http://127.0.0.1:8000/api/generate `
 | Method and path | Behavior |
 | --- | --- |
 | `GET /health` | Returns API liveness. |
-| `POST /api/generate` | Accepts `linkedin` or `instagram` and 1-1,200 characters of trimmed transcript text. Returns platform, model, hook, body, call to action, and 2-5 hashtags. |
+| `POST /api/generate` | Accepts `linkedin` or `instagram` and 1–1,200 characters of trimmed transcript text. Returns platform, model, hook, body, call to action, and 2–5 hashtags. |
 
 FastAPI returns 422 for invalid input. Generation returns 429 when busy, 502 for rejected requests or malformed model output, 503 when Ollama is unreachable, and 504 when the model request times out. Check the Uvicorn terminal for runtime logs.
 
